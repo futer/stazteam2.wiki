@@ -1,1 +1,1 @@
-![ss](https://drive.google.com/file/d/15nsBPGRkanaTHiNRTH0g45U3nnmoiiTs/view?usp=sharing)
+[Architektura](https://drive.google.com/open?id=15nsBPGRkanaTHiNRTH0g45U3nnmoiiTs)

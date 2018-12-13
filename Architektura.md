@@ -1,1 +1,1 @@
-![src](https://drive.google.com/open?id=15nsBPGRkanaTHiNRTH0g45U3nnmoiiTs)[Architektura](https://drive.google.com/open?id=15nsBPGRkanaTHiNRTH0g45U3nnmoiiTs)
+[Architektura](https://drive.google.com/open?id=15nsBPGRkanaTHiNRTH0g45U3nnmoiiTs)

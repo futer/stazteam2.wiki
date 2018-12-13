@@ -1,1 +1,1 @@
-[Architektura](https://drive.google.com/open?id=15nsBPGRkanaTHiNRTH0g45U3nnmoiiTs)
+![](https://zapodaj.net/bac3d3f68cba7.jpg.html)

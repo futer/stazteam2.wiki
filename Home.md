@@ -21,4 +21,4 @@
 * RXJS
 * GraphQL
 * Mobile First
-* SCSS (bez mozliwosci  less ;P )
+* SCSS

@@ -25,4 +25,5 @@
 # Edycja Nazwy Tekstu
 ![Edycja Nazwy Tekstu](https://zapodaj.net/images/c976b976bc339.png)
 
-
+# Zakładki admina
+[Zakładki admina](https://zapodaj.net/images/d086c114a977b.png)

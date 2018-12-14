@@ -1,2 +1,2 @@
 # Architektura
-![](https://zapodaj.net/images/bac3d3f68cba7.jpg)
+![](https://zapodaj.net/images/f77abecceb07b.jpg)
